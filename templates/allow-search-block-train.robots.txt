@@ -1,0 +1,65 @@
+# Policy: Allow AI Search & Citation, Block Offline Model Training
+# Generated from: https://www.letsgeo.cn/tools/ai-robots-generator
+
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+# 1. AI Search & Citation (Allow)
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Kimi-SearchBot
+User-agent: Googlebot
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+# 2. Classic Search (Allow)
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+# 3. Chinese Search & AI Ecosystem (Allow)
+User-agent: Baiduspider
+User-agent: Baiduspider-render
+User-agent: Bytespider
+User-agent: DeepSeekBot
+User-agent: QwenBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+# 4. User-Triggered Fetchers (Allow)
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Kimi-User
+User-agent: Perplexity-User
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+# 5. Offline Model Training (Disallow)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: KimiBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+Disallow: /
+
+# Default fallback
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://yourdomain.com/sitemap.xml

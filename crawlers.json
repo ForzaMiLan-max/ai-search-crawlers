@@ -1,0 +1,67 @@
+{
+  "updatedAt": "2026-12-18",
+  "source": "https://www.letsgeo.cn/tools/ai-robots-generator",
+  "total": 25,
+  "groups": [
+    {
+      "id": "search",
+      "label": "AI Search & Citation",
+      "labelZh": "搜索爬虫",
+      "agents": [
+        "OAI-SearchBot",
+        "Claude-SearchBot",
+        "PerplexityBot",
+        "Kimi-SearchBot",
+        "Googlebot",
+        "DuckAssistBot"
+      ]
+    },
+    {
+      "id": "classic-search",
+      "label": "Classic Search",
+      "labelZh": "经典搜索",
+      "agents": [
+        "Bingbot"
+      ]
+    },
+    {
+      "id": "cn-ecosystem",
+      "label": "Chinese Search & AI Ecosystem",
+      "labelZh": "中文与扩展",
+      "agents": [
+        "Baiduspider",
+        "Baiduspider-render",
+        "Bytespider",
+        "DeepSeekBot",
+        "QwenBot"
+      ]
+    },
+    {
+      "id": "user-fetch",
+      "label": "User-Triggered Fetchers",
+      "labelZh": "用户拉取",
+      "agents": [
+        "ChatGPT-User",
+        "Claude-User",
+        "Kimi-User",
+        "Perplexity-User",
+        "Meta-ExternalFetcher"
+      ]
+    },
+    {
+      "id": "training",
+      "label": "Offline Model Training",
+      "labelZh": "训练政策",
+      "agents": [
+        "GPTBot",
+        "ClaudeBot",
+        "KimiBot",
+        "Google-Extended",
+        "Applebot-Extended",
+        "CCBot",
+        "Meta-ExternalAgent",
+        "Amazonbot"
+      ]
+    }
+  ]
+}

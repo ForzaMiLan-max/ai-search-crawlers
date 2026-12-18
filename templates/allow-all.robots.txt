@@ -1,0 +1,12 @@
+# Policy: Allow All Search & AI Crawlers
+# Generated from: https://www.letsgeo.cn/tools/ai-robots-generator
+
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://yourdomain.com/sitemap.xml

@@ -1,0 +1,38 @@
+# Policy: Classic Search Only, Block All AI Crawlers
+# Generated from: https://www.letsgeo.cn/tools/ai-robots-generator
+
+Content-Signal: search=yes, ai-input=no, ai-train=no
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Baiduspider
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Kimi-SearchBot
+User-agent: DuckAssistBot
+User-agent: Baiduspider-render
+User-agent: Bytespider
+User-agent: DeepSeekBot
+User-agent: QwenBot
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Kimi-User
+User-agent: Perplexity-User
+User-agent: Meta-ExternalFetcher
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: KimiBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+Disallow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
